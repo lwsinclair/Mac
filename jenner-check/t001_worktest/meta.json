@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_worktest",
+  "source_file": "temp_code/worktest.sas",
+  "source_blob_sha": "1406dcb25fddde814de7883596ea0a478e57cbb7",
+  "source_commit": "269edd2a317f5d79ba41564f839e5a67c146a2fe",
+  "tier": "real_data",
+  "notes": "Ad-hoc diagnostics script from temp_code/: runs PROC OPTIONS on WORK library and dumps all macro variables. No edits required — runs as-is."
+}

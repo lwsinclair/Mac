@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_is_blank",
+  "source_file": "macro/common/is_blank.sas",
+  "source_blob_sha": "74f379bd40d66a8c9f860b626bb5764319e28069",
+  "source_commit": "269edd2a317f5d79ba41564f839e5a67c146a2fe",
+  "tier": "real_data",
+  "notes": "Caller for the %is_blank macro — foundational utility that tests SAS macro variable emptiness using %sysevalf/%superq. Written three test cases covering empty, non-empty, and spaces-only values. No data substitution needed."
+}

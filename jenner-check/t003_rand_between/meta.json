@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_rand_between",
+  "source_file": "macro/common/rand_between.sas",
+  "source_blob_sha": "84b0c31dc3590b13406466e150d72d954789a5b8",
+  "source_commit": "269edd2a317f5d79ba41564f839e5a67c146a2fe",
+  "tier": "real_data",
+  "notes": "Caller for the %rand_between macro — returns a random integer in [mpMin, mpMax] using %sysevalf + %sysfunc(floor/rand). Created a DATA step with 20 iterations to verify all values fall within the expected range and produce a PROC PRINT/MEANS summary."
+}

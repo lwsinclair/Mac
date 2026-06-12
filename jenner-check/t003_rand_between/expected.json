@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-06-12T11:10:00Z",
+  "_captured_run_id": "r_019ebb8249a0745294a0b027633d0477",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote test_rand (20 rows, 3 columns).",
+    "NOTE: PROC PRINT completed: 20 observations printed, 3 variables",
+    "NOTE: PROC MEANS statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

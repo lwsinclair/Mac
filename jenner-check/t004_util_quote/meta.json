@@ -1,0 +1,8 @@
+{
+  "bundle": "t004_util_quote",
+  "source_file": "macro/common/util_quote.sas",
+  "source_blob_sha": "053f222a4cf10a0318dad8f5f61cbe7b8befb5e5",
+  "source_commit": "269edd2a317f5d79ba41564f839e5a67c146a2fe",
+  "tier": "real_data",
+  "notes": "Caller for the %util_quote macro — wraps a value in double quotes for use in SQL WHERE IN clauses. Adapted to remove the %do/%end wrapper (which was causing a parse issue in the macro resolution context) while preserving the core %sysfunc(quote()) logic. Demonstrated with a DATALINES dataset + PROC SQL filter."
+}

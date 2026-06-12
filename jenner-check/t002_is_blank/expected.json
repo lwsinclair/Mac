@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-06-12T11:10:00Z",
+  "_captured_run_id": "r_019ebb82287e73a190be8f2a4fa8bd9c",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "TEST1 PASS: empty variable detected as blank",
+    "TEST2 PASS: non-empty variable detected as not blank",
+    "TEST3 PASS: spaces-only variable detected as blank",
+    "All is_blank tests complete."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
